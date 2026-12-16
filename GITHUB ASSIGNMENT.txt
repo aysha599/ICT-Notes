@@ -1,0 +1,9 @@
+GITHUB ASSIGNMENT:
+Three important concepts:
+1. Phishing
+Phishing is a type of cyberattack in which hackers send fake emails, messages, or websites to steal personal information such as passwords and bank details. It tricks users into sharing sensitive information.
+2. Cloud Computing
+Cloud computing is the delivery of computing services such as storage, software, and databases over the internet. It allows users to access their data from anywhere without storing everything on their own devices.
+4. Cybersecurity
+Cybersecurity is the practice of protecting computers, networks, and data from cyberattacks. It uses tools like passwords, antivirus software, and firewalls.
+
